@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Author: Hugo Gonzalez Cabanas; COURSE: CSCI220; PROJECT: Asturias website (Gijón, Lastres, food & cider); Date: 2025-12-09 -->
+  <title>Asturias | Plan your visit</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Asturias with a spotlight on Gijón, Lastres and its food & cider. Guides, responsive photos, planning tips and resources.">
+  <link rel="preload" href="assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="logo-wrap">
+    <img src="assets/img/logo.svg" alt="Asturias logo with mountains and waves" class="logo">
+    <span class="site-title">Asturias</span>
+  </div>
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">☰</button>
+  <nav id="nav" class="site-nav" aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="gijon.html">Gijón</a></li>
+      <li><a href="lastres.html">Lastres</a></li>
+      <li><a href="gastronomy.html">Food &amp; Cider</a></li>
+      <li><a href="visit.html">Plan your visit</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" class="container" role="main">
+  <header class="page-header">
+    <h1>Plan your visit</h1>
+    <p>Practical tips, a contact form with client‑side validation, and testing notes. This site follows mobile‑first, responsive and accessible practices.</p>
+  </header>
+
+  <figure class="media">
+    <picture>
+      <source media="(min-width: 1024px)" srcset="assets/img/visit-banner-1200.jpg">
+      <source media="(min-width: 600px)" srcset="assets/img/visit-banner-800.jpg">
+      <img src="assets/img/visit-banner-400.jpg" alt="Stylized travel planning banner" loading="lazy">
+    </picture>
+    <figcaption>Where mountains meet the sea—pack accordingly.</figcaption>
+  </figure>
+
+  <section aria-labelledby="tips">
+    <h2 id="tips">Quick tips</h2>
+    <ul>
+      <li>Pack a light rain jacket and comfy shoes—weather can change fast.</li>
+      <li>Book popular cider houses and restaurants in advance on weekends.</li>
+      <li>Check museum and bus schedules; rural frequency can be limited.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="contact-form">
+    <h2 id="contact-form">Contact</h2>
+    <p>Send us your questions (simulation only, no server submission).</p>
+    <form id="contact" novalidate>
+      <div class="form-control">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required aria-required="true" aria-describedby="feedback" placeholder="Your name">
+      </div>
+      <div class="form-control">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required aria-required="true" aria-describedby="feedback" placeholder="you@example.com">
+      </div>
+      <div class="form-control">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="How can we help?"></textarea>
+      </div>
+      <button type="submit" class="btn">Send</button>
+      <p id="feedback" class="feedback" role="alert" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section aria-labelledby="testing" class="testing">
+    <h2 id="testing">Testing & compatibility</h2>
+    <p><strong>Browsers tested:</strong> Chrome, Firefox, Safari.</p>
+    <p><strong>Screen sizes:</strong> mobile (~360px), laptop (~1366px), wide desktop (≥1440px).</p>
+    <details>
+      <summary>Fixed issue</summary>
+      <p>The menu button didn’t announce its state to screen readers. We added <code>aria-expanded</code> management in JavaScript and visible focus in CSS.</p>
+    </details>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <section class="external-links" aria-label="Official resources">
+    <h2>Official Resources</h2>
+    <ul>
+      <li><a href="https://www.turismoasturias.es/" target="_blank" rel="noopener">Turismo Asturias</a></li>
+      <li><a href="https://www.gijon.es/es/turismo" target="_blank" rel="noopener">Turismo Gijón</a></li>
+      <li><a href="https://www.colunga.es/" target="_blank" rel="noopener">Colunga Town Hall (Lastres)</a></li>
+    </ul>
+  </section>
+  <section class="contact" aria-label="Site info">
+    <p>© 2025 Asturias by Hugo Gonzalez Cabanas. Academic site.</p>
+  </section>
+</footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Author: Hugo Gonzalez Cabanas; COURSE: CSCI220; PROJECT: Asturias website (Gijón, Lastres, food & cider); Date: 2025-12-09 -->
+  <title>Asturias | Food & Cider</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Asturias with a spotlight on Gijón, Lastres and its food & cider. Guides, responsive photos, planning tips and resources.">
+  <link rel="preload" href="assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="logo-wrap">
+    <img src="assets/img/logo.svg" alt="Asturias logo with mountains and waves" class="logo">
+    <span class="site-title">Asturias</span>
+  </div>
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">☰</button>
+  <nav id="nav" class="site-nav" aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="gijon.html">Gijón</a></li>
+      <li><a href="lastres.html">Lastres</a></li>
+      <li><a href="gastronomy.html">Food &amp; Cider</a></li>
+      <li><a href="visit.html">Plan your visit</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" class="container" role="main">
+  <header class="page-header">
+    <h1>Food & Cider</h1>
+    <p>Asturian cuisine is hearty and local: mountain beans and cured meats, seasonal fish and seafood, a galaxy of cheeses and the region’s iconic natural cider poured high to aerate its aromas.</p>
+  </header>
+
+  <section aria-labelledby="dishes">
+    <h2 id="dishes">Signature dishes</h2>
+    <div class="grid">
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/food-fabada-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/food-fabada-800.jpg">
+          <img src="assets/img/food-fabada-400.jpg" alt="Stylized bowl of fabada with beans and meats" loading="lazy">
+        </picture>
+        <figcaption>Fabada: buttery beans with chorizo, morcilla and pork.</figcaption>
+      </figure>
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/food-cachopo-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/food-cachopo-800.jpg">
+          <img src="assets/img/food-cachopo-400.jpg" alt="Stylized cachopo cutlets" loading="lazy">
+        </picture>
+        <figcaption>Cachopo: stuffed beef cutlets, breaded and fried.</figcaption>
+      </figure>
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/food-cheese-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/food-cheese-800.jpg">
+          <img src="assets/img/food-cheese-400.jpg" alt="Stylized cheese selection including Cabrales" loading="lazy">
+        </picture>
+        <figcaption>Cheeses: Cabrales, Gamoneu, Afuega’l Pitu and more.</figcaption>
+      </figure>
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/food-cider-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/food-cider-800.jpg">
+          <img src="assets/img/food-cider-400.jpg" alt="Stylized cider pouring (escanciado)" loading="lazy">
+        </picture>
+        <figcaption>Natural cider: poured high (escanciado) to awaken the palate.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="table">
+    <h2 id="table">Quick guide</h2>
+    <table>
+      <caption>Dish, typical area and common allergens (indicative)</caption>
+      <thead>
+        <tr>
+          <th scope="col">Dish</th>
+          <th scope="col">Typical area</th>
+          <th scope="col">Allergens</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fabada</td>
+          <td>Central & Eastern Asturias</td>
+          <td>Legumes, pork</td>
+        </tr>
+        <tr>
+          <td>Cachopo</td>
+          <td>Across Asturias</td>
+          <td>Gluten (breading), dairy</td>
+        </tr>
+        <tr>
+          <td>Cheeses</td>
+          <td>Cabrales, Onís, Pría…</td>
+          <td>Dairy</td>
+        </tr>
+        <tr>
+          <td>Fish & Seafood</td>
+          <td>Coastal towns (Gijón, Lastres)</td>
+          <td>Fish, shellfish</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <section class="external-links" aria-label="Official resources">
+    <h2>Official Resources</h2>
+    <ul>
+      <li><a href="https://www.turismoasturias.es/" target="_blank" rel="noopener">Turismo Asturias</a></li>
+      <li><a href="https://www.gijon.es/es/turismo" target="_blank" rel="noopener">Turismo Gijón</a></li>
+      <li><a href="https://www.colunga.es/" target="_blank" rel="noopener">Colunga Town Hall (Lastres)</a></li>
+    </ul>
+  </section>
+  <section class="contact" aria-label="Site info">
+    <p>© 2025 Asturias by Hugo Gonzalez Cabanas. Academic site.</p>
+  </section>
+</footer>
+</body>
+</html>

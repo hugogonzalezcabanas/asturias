@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Author: Hugo Gonzalez Cabanas; COURSE: CSCI220; PROJECT: Asturias website (Gijón, Lastres, food & cider); Date: 2025-12-09 -->
+  <title>Asturias | Home</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Asturias with a spotlight on Gijón, Lastres and its food & cider. Guides, responsive photos, planning tips and resources.">
+  <link rel="preload" href="assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="logo-wrap">
+    <img src="assets/img/logo.svg" alt="Asturias logo with mountains and waves" class="logo">
+    <span class="site-title">Asturias</span>
+  </div>
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">☰</button>
+  <nav id="nav" class="site-nav" aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="gijon.html">Gijón</a></li>
+      <li><a href="lastres.html">Lastres</a></li>
+      <li><a href="gastronomy.html">Food &amp; Cider</a></li>
+      <li><a href="visit.html">Plan your visit</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" class="container" role="main">
+  <section class="hero">
+    <picture>
+      <source media="(min-width: 1024px)" srcset="assets/img/hero-1200.jpg">
+      <source media="(min-width: 600px)" srcset="assets/img/hero-800.jpg">
+      <img src="assets/img/hero-400.jpg" alt="Stylized landscape of Asturias with mountains and the Cantabrian sea" loading="eager">
+    </picture>
+    <div class="hero-text">
+      <h1>Asturias: nature, coast and flavour</h1>
+      <p><strong>Welcome!</strong> This site helps you plan and enjoy Asturias with a focus on <strong>Gijón</strong>, the fishing village of <strong>Lastres</strong>, and the region's celebrated <strong>food & cider</strong>. You'll find quick highlights, detailed guides, and practical tips—all mobile‑first and accessible.</p>
+      <a class="btn" href="visit.html">Start planning</a>
+    </div>
+  </section>
+
+  <section class="highlights" aria-labelledby="highlights-title">
+    <h2 id="highlights-title">Highlights</h2>
+    <div class="grid">
+      <article class="card">
+        <a href="gijon.html">
+          <img src="assets/img/gijon-400.jpg" srcset="assets/img/gijon-400.jpg 400w, assets/img/gijon-800.jpg 800w, assets/img/gijon-1200.jpg 1200w" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw" alt="Stylized view of Gijón city by the sea" loading="lazy">
+          <h3>Gijón</h3>
+          <p>Urban beaches, old quarter and a vibrant cultural scene by the Cantabrian coast.</p>
+        </a>
+      </article>
+      <article class="card">
+        <a href="lastres.html">
+          <img src="assets/img/lastres-400.jpg" srcset="assets/img/lastres-400.jpg 400w, assets/img/lastres-800.jpg 800w, assets/img/lastres-1200.jpg 1200w" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw" alt="Stylized hillside houses of Lastres overlooking the harbor" loading="lazy">
+          <h3>Lastres</h3>
+          <p>A clifftop fishing village with sweeping viewpoints and a charming harbour.</p>
+        </a>
+      </article>
+      <article class="card">
+        <a href="gastronomy.html">
+          <img src="assets/img/gastronomy-400.jpg" srcset="assets/img/gastronomy-400.jpg 400w, assets/img/gastronomy-800.jpg 800w, assets/img/gastronomy-1200.jpg 1200w" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 33vw" alt="Stylized dishes symbolizing Asturian cuisine and cider" loading="lazy">
+          <h3>Food &amp; Cider</h3>
+          <p>Fabada, cachopo, artisan cheeses and natural cider poured the Asturian way.</p>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-asturias">
+    <h2 id="why-asturias">Why Asturias?</h2>
+    <div class="grid">
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/gijon-sanlorenzo-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/gijon-sanlorenzo-800.jpg">
+          <img src="assets/img/gijon-sanlorenzo-400.jpg" alt="Stylized beach scene of San Lorenzo" loading="lazy">
+        </picture>
+        <figcaption>Coastline for surfers and strollers alike.</figcaption>
+      </figure>
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/lastres-sanroque-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/lastres-sanroque-800.jpg">
+          <img src="assets/img/lastres-sanroque-400.jpg" alt="Stylized viewpoint above Lastres" loading="lazy">
+        </picture>
+        <figcaption>Mountain‑meets‑sea vistas in minutes.</figcaption>
+      </figure>
+      <figure class="card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/img/food-cider-1200.jpg">
+          <source media="(min-width: 600px)" srcset="assets/img/food-cider-800.jpg">
+          <img src="assets/img/food-cider-400.jpg" alt="Stylized cider bottle and glass" loading="lazy">
+        </picture>
+        <figcaption>Hearty food, artisanal cheeses and natural cider.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <section class="external-links" aria-label="Official resources">
+    <h2>Official Resources</h2>
+    <ul>
+      <li><a href="https://www.turismoasturias.es/" target="_blank" rel="noopener">Turismo Asturias</a></li>
+      <li><a href="https://www.gijon.es/es/turismo" target="_blank" rel="noopener">Turismo Gijón</a></li>
+      <li><a href="https://www.colunga.es/" target="_blank" rel="noopener">Colunga Town Hall (Lastres)</a></li>
+    </ul>
+  </section>
+  <section class="contact" aria-label="Site info">
+    <p>© 2025 Asturias by Hugo Gonzalez Cabanas. Academic site.</p>
+  </section>
+</footer>
+</body>
+</html>

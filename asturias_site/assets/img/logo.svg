@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" role="img" aria-labelledby="title desc">
+  <title id="title">Asturias Logo</title>
+  <desc id="desc">Clip-art with green mountains and blue waves, text Asturias</desc>
+  <rect width="200" height="60" fill="#ffffff"/>
+  <path d="M0 40 L40 20 L80 40 L120 15 L160 40 L200 25 L200 60 L0 60 Z" fill="#0b3d2e" opacity="0.8"/>
+  <path d="M0 50 Q25 45 50 50 T100 50 T150 50 T200 50 L200 60 L0 60 Z" fill="#2196f3"/>
+  <text x="10" y="25" font-family="DejaVu Sans, Arial" font-size="18" fill="#0b3d2e" font-weight="bold">ASTURIAS</text>
+</svg>
